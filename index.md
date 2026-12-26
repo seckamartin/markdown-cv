@@ -33,10 +33,11 @@ __Purkyňovo Gymnázium Strážnice__
 `2024 - now`
 __NetSuite / Oracle__ Principal Software engineer.
 - Architecture and development of global search for objects in the system
-   - porting system from canceled NetSuite project to the next generation of the main product
+   - porting solution from canceled NetSuite project to the next generation of the main product
    - supporting other teams in their effort to bring their data into search
    - ensuring good performance of data indexing and querying
    - further architecting APIs to support new search use-cases
+   - occasionally helping with development of Ask Oracle (NetSuite's AI harness / agent framework)
   
 `2016 - 2024`
 __NetSuite / Oracle__ Senior Software engineer.
@@ -80,6 +81,9 @@ __Git__, __Perforce__, SVN
 
 `IDEs`
 __IntelliJ IDEA__, NetBeans, Eclipse
+
+`AI`
+__Codex__
 
 ## Other abilities
 Driving license category B
