@@ -30,8 +30,15 @@ __Brno University of Technology__ Faculty of Information Technology, Bachelor De
 __Purkyňovo Gymnázium Strážnice__
 
 ## Work experience
-
-`2016 - now`
+`2024 - now`
+__NetSuite / Oracle__ Principal Software engineer.
+- Architecture and development of global search for objects in the system
+   - porting system from canceled NetSuite project to the next generation of the main product
+   - supporting other teams in their effort to bring their data into search
+   - ensuring good performance of data indexing and querying
+   - further architecting APIs to support new search use-cases
+  
+`2016 - 2024`
 __NetSuite / Oracle__ Senior Software engineer.
 - Architecture of various features
    - ensuring consistency in how objects are presented across the UI
